@@ -1,0 +1,18 @@
+/.venv
+__pycache__
+error_screenshot.png
+giffgaff_result.png
+browser_loop.log
+loop_results.json
+
+# Web 控制面板数据目录
+/data/
+schedule_config.json
+
+# Docker
+.docker/
+
+# 环境变量文件 (包含敏感信息)
+.env
+!.env.example
+.sisyphus/

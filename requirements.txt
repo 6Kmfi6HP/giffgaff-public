@@ -1,0 +1,4 @@
+# giffgaff 自动化脚本依赖
+camoufox[geoip]>=0.1.0
+faker>=24.0.0
+tenacity>=8.2.0
